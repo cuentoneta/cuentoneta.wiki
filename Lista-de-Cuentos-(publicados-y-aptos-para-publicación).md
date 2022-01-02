@@ -1,6 +1,6 @@
 # Publicados
-01 - Horacio Quiroga - "A La Deriva"
-02 - Liliana Bodoc - "Amigos por el Viento"
+1. Horacio Quiroga - "A La Deriva"
+2. Liliana Bodoc - "Amigos por el Viento"
 
 # Aptos para publicación
 Jorge Luis Borges - "La Espera" / "La Casa de Asterión"
