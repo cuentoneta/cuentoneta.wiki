@@ -1,7 +1,7 @@
 # Publicados
 1. Horacio Quiroga - "A La Deriva"
 2. Liliana Bodoc - "Amigos por el Viento"
-3.  Philip K. Dick - "Algunas Peculiaridades de los Ojos"
+3. Philip K. Dick - "Algunas Peculiaridades de los Ojos"
 
 # Aptos para publicación
 * Jorge Luis Borges - "La Espera" / "La Casa de Asterión"
