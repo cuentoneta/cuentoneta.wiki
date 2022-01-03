@@ -1,6 +1,7 @@
 # Publicados
 1. Horacio Quiroga - "A La Deriva"
 2. Liliana Bodoc - "Amigos por el Viento"
+3.  Philip K. Dick - "Algunas Peculiaridades de los Ojos"
 
 # Aptos para publicación
 * Jorge Luis Borges - "La Espera" / "La Casa de Asterión"
@@ -12,7 +13,6 @@
 * Julio Cortázar - "La Isla A Mediodía"
 * José Saramago - "Embargo"
 * Stephen King - "El Asesino" /
-* Philip K. Dick - "Algunas Peculiaridades de los Ojos"
 * Nikolai Gógol - "La Terrible Venganza"
 * Oscar Wilde - "El Príncipe Feliz"
 * W.W. Jacobs - "La Pata de Mono"
