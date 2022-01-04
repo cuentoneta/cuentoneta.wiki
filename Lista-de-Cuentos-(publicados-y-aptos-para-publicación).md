@@ -16,6 +16,7 @@
 * Nikolai Gógol - "La Terrible Venganza"
 * Oscar Wilde - "El Príncipe Feliz"
 * W.W. Jacobs - "La Pata de Mono"
+* Felisberto Hernández - "La Pelota" (https://www.mendoza.edu.ar/wp-content/uploads/2020/03/La-pelota-de-Felisberto-Hern%C3%A1ndez.pdf)
 * Isaac Asimov - "La Última Pregunta"
 * J.D. Salinger - "Un Día Perfecto para el Pez Plátano"
 * Mary Shelley - "El Sueño": http://elespejogotico.blogspot.com/2007/12/cuento-gotico-el-sueo-mary-shelley.html
