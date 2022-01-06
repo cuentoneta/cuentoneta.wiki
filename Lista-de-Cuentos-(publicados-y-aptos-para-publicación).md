@@ -28,3 +28,4 @@
 * Marguerite Yourcenar - "El último amor del Príncipe Genghi"
 * Silvina Ocampo - "El diario de Porfiria Bernal"
 * Shirley Jackson - "El Embriagado"
+* Juan José Saer - "Verde y Negro"
