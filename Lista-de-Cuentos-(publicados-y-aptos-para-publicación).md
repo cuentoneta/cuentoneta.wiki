@@ -2,13 +2,18 @@
 1. Horacio Quiroga - "A La Deriva"
 2. Liliana Bodoc - "Amigos por el Viento"
 3. Philip K. Dick - "Algunas Peculiaridades de los Ojos"
+4. Edgard Allan Poe - "La Máscara de la Muerte Roja"
+5. Elena Poniatowska - "El Recado"
+6. Jorge Luis Borges - "La Casa de Asterión"
+7. Virginia Woolf - "Lunes o Martes"
+8. H.P. Lovecraft - "Los Gatos de Ulthar"
+9. Juan José Saer - "Al Abrigo"
+10. 
 
 # Aptos para publicación
-* Jorge Luis Borges - "La Espera" / "La Casa de Asterión"
+* James Joyce - "Eveline": https://narrativabreve.com/2013/12/cuento-breve-james-joyce-eveline.html
 * Roberto Fontanarrosa - "La Yacuaregazú" / "29/12/73"
 * Leopoldo Lugones - "El Escuerzo"
-* H.P. Lovecraft - "El Intruso" / "Los Gatos de Ulthar"
-* Edgar Allan Poe - "El Retrato Oval" / "El Gato Negro" / "El Corazón Delator" / "El Pozo y el Péndulo"
 * Ray Bradbury - "Vendrán Lluvias Suaves"
 * Julio Cortázar - "La Isla A Mediodía"
 * José Saramago - "Embargo"
