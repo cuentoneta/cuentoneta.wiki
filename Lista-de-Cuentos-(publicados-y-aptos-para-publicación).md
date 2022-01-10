@@ -8,7 +8,7 @@
 7. Virginia Woolf - "Lunes o Martes"
 8. H.P. Lovecraft - "Los Gatos de Ulthar"
 9. Juan José Saer - "Al Abrigo"
-10. 
+10. Silvina Ocampo - "El Vendedor de Estatuas"
 
 # Aptos para publicación
 * James Joyce - "Eveline": https://narrativabreve.com/2013/12/cuento-breve-james-joyce-eveline.html
