@@ -27,10 +27,6 @@
 * J.D. Salinger - "Un Día Perfecto para el Pez Plátano"
 * Mary Shelley - "El Sueño": http://elespejogotico.blogspot.com/2007/12/cuento-gotico-el-sueo-mary-shelley.html
 * Juan Rulfo - "Macario"
-* Virginia Woolf - "El Cuarteto de Cuerdas"
 * Andy Weir - "El Huevo": https://www.cuevadelobo.com/huevo-andy-weir/
-* Liliana Bodoc - "Amigos por el Viento"
 * Marguerite Yourcenar - "El último amor del Príncipe Genghi"
-* Silvina Ocampo - "El diario de Porfiria Bernal"
 * Shirley Jackson - "El Embriagado"
-* Juan José Saer - "Verde y Negro"
