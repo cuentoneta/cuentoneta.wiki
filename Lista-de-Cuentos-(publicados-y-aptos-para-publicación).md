@@ -12,6 +12,7 @@
 
 # Aptos para publicación
 * James Joyce - "Eveline": https://narrativabreve.com/2013/12/cuento-breve-james-joyce-eveline.html
+* Julio Cortázar - Algún cuento de "Bestiario"
 * Roberto Fontanarrosa - "La Yacuaregazú" / "29/12/73"
 * Leopoldo Lugones - "El Escuerzo"
 * Ray Bradbury - "Vendrán Lluvias Suaves"
