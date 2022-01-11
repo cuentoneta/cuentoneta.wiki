@@ -22,7 +22,6 @@
 * Nikolai Gógol - "La Terrible Venganza"
 * Oscar Wilde - "El Príncipe Feliz"
 * W.W. Jacobs - "La Pata de Mono"
-* Elena Poniatowska - "Recardo" (https://www.zendalibros.com/recado-cuento-elena-poniatowska/)
 * Felisberto Hernández - "La Pelota" (https://www.mendoza.edu.ar/wp-content/uploads/2020/03/La-pelota-de-Felisberto-Hern%C3%A1ndez.pdf)
 * Isaac Asimov - "La Última Pregunta"
 * J.D. Salinger - "Un Día Perfecto para el Pez Plátano"
