@@ -9,6 +9,10 @@
 8. H.P. Lovecraft - "Los Gatos de Ulthar"
 9. Juan José Saer - "Al Abrigo"
 10. Silvina Ocampo - "El Vendedor de Estatuas"
+11. Shirley Jackson - "El Embriagado"
+12. Haruki Murakami - "Sobre el Encuentro Con Una Chica 100% Perfecta en Una Soleada Mañana del Mes de Abril"
+13. Andy Weir - "El Huevo"
+14. Juana de Ibarbourou - "La Mancha de Humedad" (https://narrativabreve.com/2015/10/cuento-juana-ibarbourou-mancha-humedad.html) (u otro)
 
 # Aptos para publicación
 * James Joyce - "Eveline": https://narrativabreve.com/2013/12/cuento-breve-james-joyce-eveline.html
