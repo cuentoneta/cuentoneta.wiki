@@ -31,6 +31,4 @@
 * J.D. Salinger - "Un Día Perfecto para el Pez Plátano"
 * Mary Shelley - "El Sueño": http://elespejogotico.blogspot.com/2007/12/cuento-gotico-el-sueo-mary-shelley.html
 * Juan Rulfo - "Macario"
-* Andy Weir - "El Huevo": https://www.cuevadelobo.com/huevo-andy-weir/
 * Marguerite Yourcenar - "El último amor del Príncipe Genghi"
-* Shirley Jackson - "El Embriagado"
