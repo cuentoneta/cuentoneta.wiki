@@ -13,13 +13,15 @@
 12. Haruki Murakami - "Sobre el Encuentro Con Una Chica 100% Perfecta en Una Soleada Mañana del Mes de Abril"
 13. Andy Weir - "El Huevo"
 14. Juana de Ibarbourou - "La Mancha de Humedad" (https://narrativabreve.com/2015/10/cuento-juana-ibarbourou-mancha-humedad.html) (u otro)
+15. Agatha Christie - "Una Broma Extraña"
+16. Ray Bradbury - "Vendrán Lluvias Suaves"
+17. Ursula K. Le Guin - "Los Que Se Alejan de Omelas"
 
 # Aptos para publicación
 * James Joyce - "Eveline": https://narrativabreve.com/2013/12/cuento-breve-james-joyce-eveline.html
 * Julio Cortázar - Algún cuento de "Bestiario"
 * Roberto Fontanarrosa - "La Yacuaregazú" / "29/12/73"
 * Leopoldo Lugones - "El Escuerzo"
-* Ray Bradbury - "Vendrán Lluvias Suaves"
 * Julio Cortázar - "La Isla A Mediodía"
 * José Saramago - "Embargo"
 * Stephen King - "El Asesino" /
