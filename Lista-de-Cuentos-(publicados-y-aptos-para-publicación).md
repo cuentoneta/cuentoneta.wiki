@@ -17,6 +17,8 @@
 16. Ray Bradbury - "Vendrán Lluvias Suaves"
 17. Ursula K. Le Guin - "Los Que Se Alejan de Omelas"
 18. James Joyce - "Eveline"
+19. Roberto Fontanarrosa - "La Yacuareguazú"
+20. Clarice Lispector - "La Felicidad Clandestina"
 
 # Aptos para publicación
 * James Joyce - "Eveline": https://narrativabreve.com/2013/12/cuento-breve-james-joyce-eveline.html
