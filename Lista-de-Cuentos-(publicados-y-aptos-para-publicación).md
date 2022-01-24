@@ -38,4 +38,7 @@
 * Mary Shelley - "El Sueño": http://elespejogotico.blogspot.com/2007/12/cuento-gotico-el-sueo-mary-shelley.html
 * Juan Rulfo - "Macario"
 * Marguerite Yourcenar - "El último amor del Príncipe Genghi"
-* Fiódor Dostoievsi - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
+* Fiódor Dostoievski - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
+* Hermann Hesse - "El Lobo": https://ciudadseva.com/texto/el-lobo-hesse/
+* Svetlana Alexiévich - "Los Niños de Chernobyl": https://narrativabreve.com/2016/03/cuento-breve-recomendado-los-ninos-de-chernobil-de-svetlana-alexievick.html
+* Giovanni Bocaccio - "Los Calzones del Cura": https://ciudadseva.com/texto/los-calzones-del-cura/
