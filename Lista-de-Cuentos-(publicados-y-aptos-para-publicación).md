@@ -42,3 +42,4 @@
 * Giovanni Bocaccio - "Los Calzones del Cura": https://ciudadseva.com/texto/los-calzones-del-cura/
 * Franz Kafka - "Un Sueño": https://www.semana.com/libros/articulo/el-buitre-ante-la-ley-y-mas-cuentos-de-franz-kafka/76869/
 * Guy de Maupassant - "¿Él?": https://ciudadseva.com/texto/el/
+* Bram Stoker - "En El Valle de la Sombra": https://ciudadseva.com/texto/en-el-valle-de-la-sombra/
