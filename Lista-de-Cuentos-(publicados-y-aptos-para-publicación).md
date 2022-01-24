@@ -24,9 +24,7 @@
 23. Isabel Allende - "Una Venganza"
 
 # Aptos para publicación
-* James Joyce - "Eveline": https://narrativabreve.com/2013/12/cuento-breve-james-joyce-eveline.html
 * Julio Cortázar - Algún cuento de "Bestiario"
-* Roberto Fontanarrosa - "La Yacuaregazú" / "29/12/73"
 * Leopoldo Lugones - "El Escuerzo"
 * Julio Cortázar - "La Isla A Mediodía"
 * José Saramago - "Embargo"
@@ -42,3 +40,4 @@
 * Hermann Hesse - "El Lobo": https://ciudadseva.com/texto/el-lobo-hesse/
 * Svetlana Alexiévich - "Los Niños de Chernobyl": https://narrativabreve.com/2016/03/cuento-breve-recomendado-los-ninos-de-chernobil-de-svetlana-alexievick.html
 * Giovanni Bocaccio - "Los Calzones del Cura": https://ciudadseva.com/texto/los-calzones-del-cura/
+* Franz Kafka - "Un Sueño": https://www.semana.com/libros/articulo/el-buitre-ante-la-ley-y-mas-cuentos-de-franz-kafka/76869/
