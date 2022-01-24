@@ -19,6 +19,9 @@
 18. James Joyce - "Eveline"
 19. Roberto Fontanarrosa - "La Yacuareguazú"
 20. Clarice Lispector - "La Felicidad Clandestina"
+21. Felisberto Hernández - "La Pelota"
+22. Lord Byron - "Oscuridad"
+23. Isabel Allende - "Una Venganza"
 
 # Aptos para publicación
 * James Joyce - "Eveline": https://narrativabreve.com/2013/12/cuento-breve-james-joyce-eveline.html
@@ -28,12 +31,11 @@
 * Julio Cortázar - "La Isla A Mediodía"
 * José Saramago - "Embargo"
 * Stephen King - "El Asesino" /
-* Nikolai Gógol - "La Terrible Venganza"
 * Oscar Wilde - "El Príncipe Feliz"
 * W.W. Jacobs - "La Pata de Mono"
-* Felisberto Hernández - "La Pelota" (https://www.mendoza.edu.ar/wp-content/uploads/2020/03/La-pelota-de-Felisberto-Hern%C3%A1ndez.pdf)
 * Isaac Asimov - "La Última Pregunta"
 * J.D. Salinger - "Un Día Perfecto para el Pez Plátano"
 * Mary Shelley - "El Sueño": http://elespejogotico.blogspot.com/2007/12/cuento-gotico-el-sueo-mary-shelley.html
 * Juan Rulfo - "Macario"
 * Marguerite Yourcenar - "El último amor del Príncipe Genghi"
+* Fiódor Dostoievsi - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
