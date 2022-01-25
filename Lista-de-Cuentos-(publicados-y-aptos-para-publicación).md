@@ -45,3 +45,4 @@
 * Alice Munro - "Las Lunas de Júpiter": https://www.zendalibros.com/las-lunas-de-jupiter-un-cuento-de-alice-munro/
 * Kurt Vonnegut - "Harrison Bergeron": https://narrativabreve.com/2019/04/harrison-bergeron-cuento-vonnegut.html
 * Gabriel García Márquez - "Un Señor Muy Viejo con Unas Alas Enormes": https://ciudadseva.com/texto/un-senor-muy-viejo-con-unas-alas-enormes/
+* Charles Baudelaire - "La Moneda Falsa"
