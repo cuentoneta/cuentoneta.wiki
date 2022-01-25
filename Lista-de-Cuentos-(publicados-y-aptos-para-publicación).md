@@ -22,6 +22,7 @@
 21. Felisberto Hernández - "La Pelota"
 22. Lord Byron - "Oscuridad"
 23. Isabel Allende - "Una Venganza"
+24. Svetlana Alexiévich - "Los Niños de Chernobyl": https://narrativabreve.com/2016/03/cuento-breve-recomendado-los-ninos-de-chernobil-de-svetlana-alexievick.html
 
 # Aptos para publicación
 * Julio Cortázar - Algún cuento de "Bestiario"
@@ -38,7 +39,6 @@
 * Marguerite Yourcenar - "El último amor del Príncipe Genghi"
 * Fiódor Dostoievski - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
 * Hermann Hesse - "El Lobo": https://ciudadseva.com/texto/el-lobo-hesse/
-* Svetlana Alexiévich - "Los Niños de Chernobyl": https://narrativabreve.com/2016/03/cuento-breve-recomendado-los-ninos-de-chernobil-de-svetlana-alexievick.html
 * Giovanni Bocaccio - "Los Calzones del Cura": https://ciudadseva.com/texto/los-calzones-del-cura/
 * Franz Kafka - "Un Sueño": https://www.semana.com/libros/articulo/el-buitre-ante-la-ley-y-mas-cuentos-de-franz-kafka/76869/
 * Guy de Maupassant - "¿Él?": https://ciudadseva.com/texto/el/
