@@ -23,9 +23,9 @@
 22. Lord Byron - "Oscuridad"
 23. Isabel Allende - "Una Venganza"
 24. Svetlana Alexiévich - "Los Niños de Chernobyl": https://narrativabreve.com/2016/03/cuento-breve-recomendado-los-ninos-de-chernobil-de-svetlana-alexievick.html
+25. Julio Cortázar - "Casa Tomada"
 
 # Aptos para publicación
-* Julio Cortázar - "Casa Tomada"
 * Leopoldo Lugones - "El Escuerzo"
 * José Saramago - "Embargo"
 * Stephen King - "El Asesino" /
