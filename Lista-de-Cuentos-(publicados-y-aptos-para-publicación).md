@@ -25,9 +25,8 @@
 24. Svetlana Alexiévich - "Los Niños de Chernobyl": https://narrativabreve.com/2016/03/cuento-breve-recomendado-los-ninos-de-chernobil-de-svetlana-alexievick.html
 
 # Aptos para publicación
-* Julio Cortázar - Algún cuento de "Bestiario"
+* Julio Cortázar - "Casa Tomada"
 * Leopoldo Lugones - "El Escuerzo"
-* Julio Cortázar - "La Isla A Mediodía"
 * José Saramago - "Embargo"
 * Stephen King - "El Asesino" /
 * Oscar Wilde - "El Príncipe Feliz"
