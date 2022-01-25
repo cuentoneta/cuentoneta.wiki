@@ -43,3 +43,5 @@
 * Franz Kafka - "Un Sueño": https://www.semana.com/libros/articulo/el-buitre-ante-la-ley-y-mas-cuentos-de-franz-kafka/76869/
 * Guy de Maupassant - "¿Él?": https://ciudadseva.com/texto/el/
 * Bram Stoker - "En El Valle de la Sombra": https://ciudadseva.com/texto/en-el-valle-de-la-sombra/
+* Alice Munro - "Las Lunas de Júpiter": https://www.zendalibros.com/las-lunas-de-jupiter-un-cuento-de-alice-munro/
+* Kurt Vonnegut - "Harrison Bergeron": https://narrativabreve.com/2019/04/harrison-bergeron-cuento-vonnegut.html
