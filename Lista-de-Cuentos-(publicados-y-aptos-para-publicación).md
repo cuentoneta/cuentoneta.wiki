@@ -33,7 +33,7 @@
 * W.W. Jacobs - "La Pata de Mono"
 * Isaac Asimov - "La Última Pregunta"
 * J.D. Salinger - "Un Día Perfecto para el Pez Plátano"
-* Mary Shelley - "El Sueño": http://elespejogotico.blogspot.com/2007/12/cuento-gotico-el-sueo-mary-shelley.html
+* Mary Shelley - "Maurice"
 * Juan Rulfo - "Macario"
 * Marguerite Yourcenar - "El último amor del Príncipe Genghi"
 * Fiódor Dostoievski - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
@@ -46,3 +46,14 @@
 * Kurt Vonnegut - "Harrison Bergeron": https://narrativabreve.com/2019/04/harrison-bergeron-cuento-vonnegut.html
 * Gabriel García Márquez - "Un Señor Muy Viejo con Unas Alas Enormes": https://ciudadseva.com/texto/un-senor-muy-viejo-con-unas-alas-enormes/
 * Charles Baudelaire - "La Moneda Falsa"
+* Charles Dickens - "La Visita del Señor Testator": https://ciudadseva.com/texto/la-visita-del-senor-testator/
+* Patricia Highsmith - "Noche Tranquila"
+* El Marqués de Sade - "El Aparecido"
+* Emilia Pardo Bazán - "El Jardinero" / "La Paloma"
+* Rabindranath Tagore - "El Fin"
+* Peter Handke - "Cuando el Niño era Niño"
+* Federico García Lorca
+* Julio Verne
+* Arthur Conan Doyle
+* Miguel de Cervantes
+* Miguel de Unamuno
