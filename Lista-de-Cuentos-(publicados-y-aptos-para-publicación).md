@@ -33,7 +33,7 @@
 * W.W. Jacobs - "La Pata de Mono"
 * Isaac Asimov - "La Última Pregunta"
 * J.D. Salinger - "Un Día Perfecto para el Pez Plátano"
-* Mary Shelley - "Maurice"
+* Mary Shelley - "Roger Dodsworth, el Inglés Reanimado"
 * Juan Rulfo - "Macario"
 * Marguerite Yourcenar - "El último amor del Príncipe Genghi"
 * Fiódor Dostoievski - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
@@ -52,6 +52,8 @@
 * Emilia Pardo Bazán - "El Jardinero" / "La Paloma"
 * Rabindranath Tagore - "El Fin"
 * Peter Handke - "Cuando el Niño era Niño"
+
+# Buscar cuentos de
 * Federico García Lorca
 * Julio Verne
 * Arthur Conan Doyle
