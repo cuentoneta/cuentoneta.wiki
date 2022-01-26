@@ -28,7 +28,7 @@
 # Aptos para publicación
 * Leopoldo Lugones - "El Escuerzo"
 * José Saramago - "Embargo"
-* Stephen King - "El Ordenador de los Dioses"
+* Stephen King - "El Ordenador de los Dioses": https://biblioteca.org.ar/libros/1609.htm
 * Oscar Wilde - "El Príncipe Feliz"
 * W.W. Jacobs - "La Pata de Mono"
 * Isaac Asimov - "La Última Pregunta"
