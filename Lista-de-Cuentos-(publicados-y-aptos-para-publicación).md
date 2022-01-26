@@ -28,7 +28,7 @@
 # Aptos para publicación
 * Leopoldo Lugones - "El Escuerzo"
 * José Saramago - "Embargo"
-* Stephen King - "El Asesino" /
+* Stephen King - "El Ordenador de los Dioses"
 * Oscar Wilde - "El Príncipe Feliz"
 * W.W. Jacobs - "La Pata de Mono"
 * Isaac Asimov - "La Última Pregunta"
