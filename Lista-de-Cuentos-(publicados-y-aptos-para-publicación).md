@@ -12,7 +12,7 @@
 11. Shirley Jackson - "El Embriagado"
 12. Haruki Murakami - "Sobre el Encuentro Con Una Chica 100% Perfecta en Una Soleada Mañana del Mes de Abril"
 13. Andy Weir - "El Huevo"
-14. Juana de Ibarbourou - "La Mancha de Humedad" (https://narrativabreve.com/2015/10/cuento-juana-ibarbourou-mancha-humedad.html) (u otro)
+14. Juana de Ibarbourou - "La Mancha de Humedad"
 15. Agatha Christie - "Una Broma Extraña"
 16. Ray Bradbury - "Vendrán Lluvias Suaves"
 17. Ursula K. Le Guin - "Los Que Se Alejan de Omelas"
@@ -22,7 +22,7 @@
 21. Felisberto Hernández - "La Pelota"
 22. Lord Byron - "Oscuridad"
 23. Isabel Allende - "Una Venganza"
-24. Svetlana Alexiévich - "Los Niños de Chernobyl": https://narrativabreve.com/2016/03/cuento-breve-recomendado-los-ninos-de-chernobil-de-svetlana-alexievick.html
+24. Svetlana Alexiévich - "Los Niños de Chernobyl"
 25. Julio Cortázar - "Casa Tomada"
 
 # Aptos para publicación
