@@ -24,8 +24,11 @@
 23. Isabel Allende - "Una Venganza"
 24. Svetlana Alexiévich - "Los Niños de Chernobyl"
 25. Julio Cortázar - "Casa Tomada"
+26. Patricia Highsmith - "Noche Tranquila"
 
 # Aptos para publicación
+* Mary Shelley - "Roger Dodsworth, el Inglés Reanimado"
+* Rabindranath Tagore - "El Fin"
 * Leopoldo Lugones - "El Escuerzo"
 * José Saramago - "Embargo"
 * Stephen King - "El Ordenador de los Dioses": https://biblioteca.org.ar/libros/1609.htm
@@ -33,7 +36,6 @@
 * W.W. Jacobs - "La Pata de Mono"
 * Isaac Asimov - "La Última Pregunta"
 * J.D. Salinger - "Un Día Perfecto para el Pez Plátano"
-* Mary Shelley - "Roger Dodsworth, el Inglés Reanimado"
 * Juan Rulfo - "Macario"
 * Marguerite Yourcenar - "El último amor del Príncipe Genghi"
 * Fiódor Dostoievski - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
@@ -47,10 +49,9 @@
 * Gabriel García Márquez - "Un Señor Muy Viejo con Unas Alas Enormes": https://ciudadseva.com/texto/un-senor-muy-viejo-con-unas-alas-enormes/
 * Charles Baudelaire - "La Moneda Falsa"
 * Charles Dickens - "La Visita del Señor Testator": https://ciudadseva.com/texto/la-visita-del-senor-testator/
-* Patricia Highsmith - "Noche Tranquila"
 * El Marqués de Sade - "El Aparecido"
 * Emilia Pardo Bazán - "El Jardinero" / "La Paloma"
-* Rabindranath Tagore - "El Fin"
+
 * Peter Handke - "Cuando el Niño era Niño"
 
 # Buscar cuentos de
