@@ -61,3 +61,4 @@
 * Miguel de Cervantes
 * Miguel de Unamuno
 * Alejandro Dolina
+* Louise Marie Alcott
