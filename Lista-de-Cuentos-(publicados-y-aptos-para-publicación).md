@@ -26,12 +26,12 @@
 25. Julio Cortázar - "Casa Tomada"
 26. Patricia Highsmith - "Noche Tranquila"
 27. Mary Shelley - "Roger Dodsworth, el Inglés Reanimado"
+28. Stephen King - "El Ordenador de los Dioses"
 
 # Aptos para publicación
 * Rabindranath Tagore - "El Fin"
 * Leopoldo Lugones - "El Escuerzo"
 * José Saramago - "Embargo"
-* Stephen King - "El Ordenador de los Dioses": https://biblioteca.org.ar/libros/1609.htm
 * Oscar Wilde - "El Príncipe Feliz"
 * W.W. Jacobs - "La Pata de Mono"
 * Isaac Asimov - "La Última Pregunta"
@@ -62,3 +62,4 @@
 * Miguel de Cervantes
 * Miguel de Unamuno
 * Louise Marie Alcott
+* Clive Barker (un relato, "Abajo, Satán": https://www.fabulantes.com/2017/09/abajo-satan-clive-barker-libros-de-sangre-ii/)
