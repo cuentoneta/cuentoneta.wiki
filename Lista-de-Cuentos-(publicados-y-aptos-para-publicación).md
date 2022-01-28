@@ -25,9 +25,9 @@
 24. Svetlana Alexiévich - "Los Niños de Chernobyl"
 25. Julio Cortázar - "Casa Tomada"
 26. Patricia Highsmith - "Noche Tranquila"
+27. Mary Shelley - "Roger Dodsworth, el Inglés Reanimado"
 
 # Aptos para publicación
-* Mary Shelley - "Roger Dodsworth, el Inglés Reanimado"
 * Rabindranath Tagore - "El Fin"
 * Leopoldo Lugones - "El Escuerzo"
 * José Saramago - "Embargo"
