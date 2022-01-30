@@ -27,6 +27,7 @@
 26. Patricia Highsmith - "Noche Tranquila"
 27. Mary Shelley - "Roger Dodsworth, el Inglés Reanimado"
 28. Stephen King - "El Ordenador de los Dioses"
+29. Charles Baudelaire - "La Moneda Falsa"
 
 # Aptos para publicación
 * Rabindranath Tagore - "El Fin"
