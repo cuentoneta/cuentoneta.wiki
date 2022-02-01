@@ -48,8 +48,6 @@
 * Bram Stoker - "En El Valle de la Sombra": https://ciudadseva.com/texto/en-el-valle-de-la-sombra/
 * Alice Munro - "Las Lunas de Júpiter": https://www.zendalibros.com/las-lunas-de-jupiter-un-cuento-de-alice-munro/
 * Kurt Vonnegut - "Harrison Bergeron": https://narrativabreve.com/2019/04/harrison-bergeron-cuento-vonnegut.html
-* Gabriel García Márquez - "Un Señor Muy Viejo con Unas Alas Enormes": https://ciudadseva.com/texto/un-senor-muy-viejo-con-unas-alas-enormes/
-* Charles Baudelaire - "La Moneda Falsa"
 * Charles Dickens - "La Visita del Señor Testator": https://ciudadseva.com/texto/la-visita-del-senor-testator/
 * El Marqués de Sade - "El Aparecido"
 * Emilia Pardo Bazán - "El Jardinero" / "La Paloma"
