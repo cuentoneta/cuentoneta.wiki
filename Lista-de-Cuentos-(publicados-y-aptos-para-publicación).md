@@ -28,9 +28,10 @@
 27. Mary Shelley - "Roger Dodsworth, el Inglés Reanimado"
 28. Stephen King - "El Ordenador de los Dioses"
 29. Charles Baudelaire - "La Moneda Falsa"
+30. Gabriel García Márquez - "Un Señor Muy Viejo con Unas Alas Enormes"
+31. Rabindranath Tagore - "El Fin"
 
 # Aptos para publicación
-* Rabindranath Tagore - "El Fin"
 * Leopoldo Lugones - "El Escuerzo"
 * José Saramago - "Embargo"
 * Oscar Wilde - "El Príncipe Feliz"
