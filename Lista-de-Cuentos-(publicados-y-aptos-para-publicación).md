@@ -30,9 +30,10 @@
 29. Charles Baudelaire - "La Moneda Falsa"
 30. Gabriel García Márquez - "Un Señor Muy Viejo con Unas Alas Enormes"
 31. Rabindranath Tagore - "El Fin"
+32. Leopoldo Lugones - "El Escuerzo"
 
 # Aptos para publicación
-* Leopoldo Lugones - "El Escuerzo"
+* Aurora Dupin / George Sand - "Los Fuegos Fatuos"
 * José Saramago - "Embargo"
 * Oscar Wilde - "El Príncipe Feliz"
 * W.W. Jacobs - "La Pata de Mono"
