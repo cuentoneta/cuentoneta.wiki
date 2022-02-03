@@ -31,9 +31,9 @@
 30. Gabriel García Márquez - "Un Señor Muy Viejo con Unas Alas Enormes"
 31. Rabindranath Tagore - "El Fin"
 32. Leopoldo Lugones - "El Escuerzo"
+33. George Sand - "Los Fuegos Fatuos"
 
 # Aptos para publicación
-* Aurora Dupin / George Sand - "Los Fuegos Fatuos"
 * José Saramago - "Embargo"
 * Oscar Wilde - "El Príncipe Feliz"
 * W.W. Jacobs - "La Pata de Mono"
