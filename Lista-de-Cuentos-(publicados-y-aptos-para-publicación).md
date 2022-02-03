@@ -32,11 +32,11 @@
 31. Rabindranath Tagore - "El Fin"
 32. Leopoldo Lugones - "El Escuerzo"
 33. George Sand - "Los Fuegos Fatuos"
+34. W.W. Jacobs - "La Pata de Mono"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
 * Oscar Wilde - "El Príncipe Feliz"
-* W.W. Jacobs - "La Pata de Mono"
 * Isaac Asimov - "La Última Pregunta"
 * J.D. Salinger - "Un Día Perfecto para el Pez Plátano"
 * Juan Rulfo - "Macario"
@@ -53,7 +53,6 @@
 * El Marqués de Sade - "El Aparecido"
 * Emilia Pardo Bazán - "El Jardinero" / "La Paloma"
 * Alejandro Dolina - "Máscaras" (para publicar en carnaval): http://leerporquesi-1007.blogspot.com/2013/06/dolina-alejandro-mascaras.html
-
 * Peter Handke - "Cuando el Niño era Niño"
 * Osvaldo Soriano - "El Penal más Largo del Mundo": http://www.bnm.me.gov.ar/giga1/documentos/EL006053.pdf
 
