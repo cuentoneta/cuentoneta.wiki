@@ -33,6 +33,7 @@
 32. Leopoldo Lugones - "El Escuerzo"
 33. George Sand - "Los Fuegos Fatuos"
 34. W.W. Jacobs - "La Pata de Mono"
+35. Franz Kafka - "El Sueño"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
@@ -44,7 +45,6 @@
 * Fiódor Dostoievski - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
 * Hermann Hesse - "El Lobo": https://ciudadseva.com/texto/el-lobo-hesse/
 * Giovanni Bocaccio - "Los Calzones del Cura": https://ciudadseva.com/texto/los-calzones-del-cura/
-* Franz Kafka - "Un Sueño": https://www.semana.com/libros/articulo/el-buitre-ante-la-ley-y-mas-cuentos-de-franz-kafka/76869/
 * Guy de Maupassant - "¿Él?": https://ciudadseva.com/texto/el/
 * Bram Stoker - "En El Valle de la Sombra": https://ciudadseva.com/texto/en-el-valle-de-la-sombra/
 * Alice Munro - "Las Lunas de Júpiter": https://www.zendalibros.com/las-lunas-de-jupiter-un-cuento-de-alice-munro/
@@ -55,6 +55,7 @@
 * Alejandro Dolina - "Máscaras" (para publicar en carnaval): http://leerporquesi-1007.blogspot.com/2013/06/dolina-alejandro-mascaras.html
 * Peter Handke - "Cuando el Niño era Niño"
 * Osvaldo Soriano - "El Penal más Largo del Mundo": http://www.bnm.me.gov.ar/giga1/documentos/EL006053.pdf
+* Rodolfo Walsh - "El Kilo de Oro"
 
 # Buscar cuentos de
 * Federico García Lorca
