@@ -34,6 +34,7 @@
 33. George Sand - "Los Fuegos Fatuos"
 34. W.W. Jacobs - "La Pata de Mono"
 35. Franz Kafka - "El Sueño"
+36. Juan Rulfo - "Macario"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
