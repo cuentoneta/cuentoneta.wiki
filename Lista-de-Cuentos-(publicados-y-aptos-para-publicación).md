@@ -35,6 +35,7 @@
 34. W.W. Jacobs - "La Pata de Mono"
 35. Franz Kafka - "El Sueño"
 36. Juan Rulfo - "Macario"
+37 - Osvaldo Soriano - "El Penal Más Largo del Mundo"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
@@ -55,7 +56,6 @@
 * Emilia Pardo Bazán - "El Jardinero" / "La Paloma"
 * Alejandro Dolina - "Máscaras" (para publicar en carnaval): http://leerporquesi-1007.blogspot.com/2013/06/dolina-alejandro-mascaras.html
 * Peter Handke - "Cuando el Niño era Niño"
-* Osvaldo Soriano - "El Penal más Largo del Mundo": http://www.bnm.me.gov.ar/giga1/documentos/EL006053.pdf
 * Rodolfo Walsh - "El Kilo de Oro"
 
 # Buscar cuentos de
