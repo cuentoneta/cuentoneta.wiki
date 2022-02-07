@@ -36,6 +36,7 @@
 35. Franz Kafka - "El Sueño"
 36. Juan Rulfo - "Macario"
 37 - Osvaldo Soriano - "El Penal Más Largo del Mundo"
+38 - Alice Munro - "Las Lunas de Júpiter"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
