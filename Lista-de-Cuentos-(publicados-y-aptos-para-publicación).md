@@ -35,8 +35,8 @@
 34. W.W. Jacobs - "La Pata de Mono"
 35. Franz Kafka - "El Sueño"
 36. Juan Rulfo - "Macario"
-37 - Osvaldo Soriano - "El Penal Más Largo del Mundo"
-38 - Alice Munro - "Las Lunas de Júpiter"
+37. Osvaldo Soriano - "El Penal Más Largo del Mundo"
+38. Alice Munro - "Las Lunas de Júpiter"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
@@ -50,7 +50,6 @@
 * Giovanni Bocaccio - "Los Calzones del Cura": https://ciudadseva.com/texto/los-calzones-del-cura/
 * Guy de Maupassant - "¿Él?": https://ciudadseva.com/texto/el/
 * Bram Stoker - "En El Valle de la Sombra": https://ciudadseva.com/texto/en-el-valle-de-la-sombra/
-* Alice Munro - "Las Lunas de Júpiter": https://www.zendalibros.com/las-lunas-de-jupiter-un-cuento-de-alice-munro/
 * Kurt Vonnegut - "Harrison Bergeron": https://narrativabreve.com/2019/04/harrison-bergeron-cuento-vonnegut.html
 * Charles Dickens - "La Visita del Señor Testator": https://ciudadseva.com/texto/la-visita-del-senor-testator/
 * El Marqués de Sade - "El Aparecido"
