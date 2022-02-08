@@ -37,6 +37,7 @@
 36. Juan Rulfo - "Macario"
 37. Osvaldo Soriano - "El Penal Más Largo del Mundo"
 38. Alice Munro - "Las Lunas de Júpiter"
+39. "El Príncipe Feliz" - Oscar Wilde
 
 # Aptos para publicación
 * José Saramago - "Embargo"
