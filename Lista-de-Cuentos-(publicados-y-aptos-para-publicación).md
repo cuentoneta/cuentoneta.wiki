@@ -39,12 +39,11 @@
 38. Alice Munro - "Las Lunas de Júpiter"
 39. "El Príncipe Feliz" - Oscar Wilde
 40. Giovanni Bocaccio - "Los Calzones del Cura"
+41. J.D. Salinger - "Un Día Perfecto para el Pez Banana"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
 * Isaac Asimov - "La Última Pregunta"
-* J.D. Salinger - "Un Día Perfecto para el Pez Plátano"
-* Juan Rulfo - "Macario"
 * Marguerite Yourcenar - "El último amor del Príncipe Genghi"
 * Fiódor Dostoievski - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
 * Hermann Hesse - "El Lobo": https://ciudadseva.com/texto/el-lobo-hesse/
