@@ -38,17 +38,16 @@
 37. Osvaldo Soriano - "El Penal Más Largo del Mundo"
 38. Alice Munro - "Las Lunas de Júpiter"
 39. "El Príncipe Feliz" - Oscar Wilde
+40. Giovanni Bocaccio - "Los Calzones del Cura"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
-* Oscar Wilde - "El Príncipe Feliz"
 * Isaac Asimov - "La Última Pregunta"
 * J.D. Salinger - "Un Día Perfecto para el Pez Plátano"
 * Juan Rulfo - "Macario"
 * Marguerite Yourcenar - "El último amor del Príncipe Genghi"
 * Fiódor Dostoievski - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
 * Hermann Hesse - "El Lobo": https://ciudadseva.com/texto/el-lobo-hesse/
-* Giovanni Bocaccio - "Los Calzones del Cura": https://ciudadseva.com/texto/los-calzones-del-cura/
 * Guy de Maupassant - "¿Él?": https://ciudadseva.com/texto/el/
 * Bram Stoker - "En El Valle de la Sombra": https://ciudadseva.com/texto/en-el-valle-de-la-sombra/
 * Kurt Vonnegut - "Harrison Bergeron": https://narrativabreve.com/2019/04/harrison-bergeron-cuento-vonnegut.html
