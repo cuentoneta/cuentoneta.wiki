@@ -42,6 +42,7 @@
 41. J.D. Salinger - "Un Día Perfecto para el Pez Banana"
 42. Los Hermanos Grimm - "Yorinda y Yoringuel"
 43. Ruben Fonseca - "Entrevista"
+44. Eduardo Galeano - "Los Vientos y los Días"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
