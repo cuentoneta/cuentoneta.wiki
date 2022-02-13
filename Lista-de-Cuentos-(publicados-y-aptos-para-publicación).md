@@ -40,6 +40,8 @@
 39. "El Príncipe Feliz" - Oscar Wilde
 40. Giovanni Bocaccio - "Los Calzones del Cura"
 41. J.D. Salinger - "Un Día Perfecto para el Pez Banana"
+42. Los Hermanos Grimm - "Yorinda y Yoringuel"
+43. Ruben Fonseca - "Entrevista"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
