@@ -44,11 +44,11 @@
 43. Ruben Fonseca - "Entrevista"
 44. Eduardo Galeano - "Los Vientos y los Días"
 45. Julio Verne - "Un Drama en los Aires"
+46. Marguerite Yourcenar - "Cuento Azul"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
 * Isaac Asimov - "La Última Pregunta"
-* Marguerite Yourcenar - "El último amor del Príncipe Genghi"
 * Fiódor Dostoievski - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
 * Hermann Hesse - "El Lobo": https://ciudadseva.com/texto/el-lobo-hesse/
 * Guy de Maupassant - "¿Él?": https://ciudadseva.com/texto/el/
