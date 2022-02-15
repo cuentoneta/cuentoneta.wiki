@@ -60,7 +60,6 @@
 * Alejandro Dolina - "Máscaras" (para publicar en carnaval): http://leerporquesi-1007.blogspot.com/2013/06/dolina-alejandro-mascaras.html
 * Peter Handke - "Cuando el Niño era Niño"
 * Rodolfo Walsh - "El Kilo de Oro"
-* Eduardo Galeano - "Los Vientos y Los Años"
 
 # Buscar cuentos de
 * Federico García Lorca
