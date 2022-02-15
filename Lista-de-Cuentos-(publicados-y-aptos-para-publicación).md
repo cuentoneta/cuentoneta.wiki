@@ -43,6 +43,7 @@
 42. Los Hermanos Grimm - "Yorinda y Yoringuel"
 43. Ruben Fonseca - "Entrevista"
 44. Eduardo Galeano - "Los Vientos y los Días"
+45. Julio Verne - "Un Drama en los Aires"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
@@ -63,7 +64,6 @@
 
 # Buscar cuentos de
 * Federico García Lorca
-* Julio Verne
 * Arthur Conan Doyle
 * Miguel de Cervantes
 * Miguel de Unamuno
