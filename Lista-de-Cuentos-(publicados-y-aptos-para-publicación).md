@@ -53,7 +53,6 @@
 
 # Aptos para publicación
 * José Saramago - "Embargo"
-* Isaac Asimov - "La Última Pregunta"
 * Fiódor Dostoievski - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
 * Hermann Hesse - "El Lobo": https://ciudadseva.com/texto/el-lobo-hesse/
 * Guy de Maupassant - "¿Él?": https://ciudadseva.com/texto/el/
