@@ -62,7 +62,6 @@
 * Charles Dickens - "La Visita del Señor Testator": https://ciudadseva.com/texto/la-visita-del-senor-testator/
 * El Marqués de Sade - "El Aparecido"
 * Emilia Pardo Bazán - "El Jardinero" / "La Paloma"
-* Alejandro Dolina - "Máscaras" (para publicar en carnaval): http://leerporquesi-1007.blogspot.com/2013/06/dolina-alejandro-mascaras.html
 * Peter Handke - "Cuando el Niño era Niño"
 * Rodolfo Walsh - "El Kilo de Oro"
 
