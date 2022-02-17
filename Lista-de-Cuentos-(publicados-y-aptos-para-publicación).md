@@ -45,6 +45,7 @@
 44. Eduardo Galeano - "Los Vientos y los Días"
 45. Julio Verne - "Un Drama en los Aires"
 46. Marguerite Yourcenar - "Cuento Azul"
+47. Alejandra Pizarnik - "A Tiempo y No"
 
 # Aptos para publicación
 * José Saramago - "Embargo"
