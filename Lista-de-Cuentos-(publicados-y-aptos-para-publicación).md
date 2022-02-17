@@ -46,7 +46,7 @@
 45. Julio Verne - "Un Drama en los Aires"
 46. Marguerite Yourcenar - "Cuento Azul"
 47. Alejandra Pizarnik - "A Tiempo y No"
-
+48. Isaac Asimov - "Amor Verdadero"
 ...
 
 60. Alejandro Dolina - "Máscaras"
