@@ -57,7 +57,6 @@
 # Aptos para publicación
 * José Saramago - "Embargo"
 * Fiódor Dostoievski - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
-* Hermann Hesse - "El Lobo": https://ciudadseva.com/texto/el-lobo-hesse/
 * Guy de Maupassant - "¿Él?": https://ciudadseva.com/texto/el/
 * Bram Stoker - "En El Valle de la Sombra": https://ciudadseva.com/texto/en-el-valle-de-la-sombra/
 * Kurt Vonnegut - "Harrison Bergeron": https://narrativabreve.com/2019/04/harrison-bergeron-cuento-vonnegut.html
@@ -68,9 +67,4 @@
 * Rodolfo Walsh - "El Kilo de Oro"
 
 # Buscar cuentos de
-* Federico García Lorca
-* Arthur Conan Doyle
-* Miguel de Cervantes
-* Miguel de Unamuno
-* Louise Marie Alcott
 * Clive Barker (un relato, "Abajo, Satán": https://www.fabulantes.com/2017/09/abajo-satan-clive-barker-libros-de-sangre-ii/)
