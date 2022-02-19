@@ -48,6 +48,7 @@
 47. Alejandra Pizarnik - "A Tiempo y No"
 48. Isaac Asimov - "Amor Verdadero"
 49. Herman Hesse - "La Leyenda del Rey Indio"
+50. Ítalo Calvino - "El Relámpago"
 
 ...
 
