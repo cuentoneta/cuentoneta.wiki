@@ -47,6 +47,8 @@
 46. Marguerite Yourcenar - "Cuento Azul"
 47. Alejandra Pizarnik - "A Tiempo y No"
 48. Isaac Asimov - "Amor Verdadero"
+49. Herman Hesse - "La Leyenda del Rey Indio"
+
 ...
 
 60. Alejandro Dolina - "Máscaras"
