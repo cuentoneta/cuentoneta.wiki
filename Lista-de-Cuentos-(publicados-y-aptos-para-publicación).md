@@ -49,7 +49,7 @@
 48. Isaac Asimov - "Amor Verdadero"
 49. Herman Hesse - "La Leyenda del Rey Indio"
 50. Ítalo Calvino - "El Relámpago"
-51 - Hans Christian Andersen - "Pulgarcita"
+51. Hans Christian Andersen - "Pulgarcita"
 
 ...
 
