@@ -56,6 +56,7 @@
 60. Alejandro Dolina - "Máscaras"
 
 # Aptos para publicación
+
 * José Saramago - "Embargo"
 * Fiódor Dostoievski - "El Árbol Navideño y la Boda": https://web.archive.org/web/20080113055104/http://www.ciudadseva.com/textos/cuentos/rus/dosto/arbol.htm
 * Guy de Maupassant - "¿Él?": https://ciudadseva.com/texto/el/
@@ -69,3 +70,4 @@
 
 # Buscar cuentos de
 * Clive Barker (un relato, "Abajo, Satán": https://www.fabulantes.com/2017/09/abajo-satan-clive-barker-libros-de-sangre-ii/)
+* Rudyard Kipling
