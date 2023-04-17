@@ -5,4 +5,4 @@ Inspiración para features:
 * https://short-stories.co/
 * https://www.short-story.me
 * https://theshortstory.co.uk
- * Ver sección "About", donde se explica qué es un cuento.
+  * Ver sección "About", donde se explica qué es un cuento.
