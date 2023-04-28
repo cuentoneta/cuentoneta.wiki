@@ -8,3 +8,6 @@ Inspiración para features:
 * https://www.short-story.me
 * https://theshortstory.co.uk
   * Ver sección "About", donde se explica qué es un cuento.
+
+## Recursos
+* Libros de Lectura del Bicentenario (2015): http://rescatederecursos.blogspot.com/2016/02/libros-de-lectura-del-bicentenario-plan.html
