@@ -18,6 +18,6 @@
 # Marzo de 2024
 * Publicación de la lista “Cuentos por la Memoria”, con motivo del Día por la Memoria, la Verdad y la Justicia, conmemorado el 24 de Marzo.
 # Abril de 2024:
-Lanzamiento de la edición“Cuentos por Malvinas”, para  rememorar el 41° aniversario del “Día del Veterano y de los Caídos en la Guerra de Malvinas”.
+Lanzamiento de la edición “Cuentos por Malvinas”, para  rememorar el 41° aniversario del “Día del Veterano y de los Caídos en la Guerra de Malvinas”.
 # Mayo de 2024
 * Planificación del módulo “Elige tu propia lectura”, en el cual se asignará a un usuario particular un desafío de lectura, consistente en la generación de una storylist a medida para cada usuario. Fecha tentativa de lanzamiento para Agosto de 2024.
