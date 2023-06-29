@@ -6,6 +6,7 @@
 
 Edición # | Cuento | Autor/a
 -- | -- | --
+0 | Instrucciones para leer en Otoño | Sofía Abramovich
 1 | Piedras como Estrellas | Angelica Gorodischer
 2 | Querida: Voy a comprar cigarrillos y vuelvo | Alberto Laiseca
 3 | Manos | Elsa Bornemann
