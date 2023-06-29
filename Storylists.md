@@ -1,4 +1,6 @@
-# Cuentos de Otoño 
+#Publicadas
+
+## Cuentos de Otoño 
 
 <html>
 <body>
@@ -32,6 +34,6 @@ Edición # | Cuento | Autor/a
 </body>
 </html>
 
-# FEC English Sessions
+## FEC English Sessions
 
-# Cuentos de Verano (Cuentoneta 1.0)
+## Cuentos de Verano (Cuentoneta 1.0)
