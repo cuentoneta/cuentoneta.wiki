@@ -19,14 +19,14 @@ Edición # | Cuento | Autor/a
 10 | Relato de un Utilero | Roberto Fontanarrosa
 11 | Pasa Siempre en esta Casa | Samanta Schweblin
 12 | El Árbol de la Buena Muerte | Héctor Oesterheld
-13 | Amalia Jamilis | Después del Cine
-14 | Juan José Saer | La Tardecita
-15 | Silvia Iparraguirre | El Libro
-16 | Adolfo Bioy Casares | Las Vísperas de Fausto
-17 | Abelardo Castillo | Conejo
-18 | Leila Guerriero | No te suelto
-19 | Luisa Valenzuela | Tango
-20 | Leopoldo Lugones | Flores de Durazno
+13 | Después del Cine | Amalia Jamilis
+14 | La Tardecita | Juan José Saer
+15 | El Libro | Silvia Iparraguirre
+16 | Las Vísperas de Fausto | Adolfo Bioy Casares
+17 | Conejo | Abelardo Castillo
+18 | No te suelto | Leila Guerriero
+19 | Tango | Luisa Valenzuela
+20  | Flores de Durazno | Leopoldo Lugones
 
 <!--EndFragment-->
 </body>
