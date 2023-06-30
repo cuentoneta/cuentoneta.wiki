@@ -41,4 +41,10 @@ Edición # | Cuento | Autor/a
 
 ## FEC English Sessions
 
+Edición # | Cuento | Autor/a
+-- | -- | --
+1 | Araby | James Joyce
+2 | The Winepress | Josef Essberger
+
+
 ## Cuentos de Verano (Cuentoneta 1.0)
