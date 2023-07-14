@@ -4,7 +4,7 @@
 
 #### Títulos tentativos
 1. El Precio, de Neil Gaiman
-2. 
+2. Nunca Creí que me Pasara a Mí, de Irvin D. Yalom
 
 ## "Cuentos de Terror" de Alberto Laiseca
 
@@ -14,12 +14,9 @@ Edición # | Cuento | Autor/a
 0 | Intro | Alberto Laiseca
 1 | ¿Pones o Pagas? | Judith Garner
 2 | A las Ricas Empanadas | Alberto Laiseca
-2 | Algo Muy Grave va a Suceder en este Pueblo | Gabriel García Márquez
-3 | Algo Repelente | William F. Nolan
-4 | Aphra | Nancy A. Collins
-
-
-
+3 | Algo Muy Grave va a Suceder en este Pueblo | Gabriel García Márquez
+4 | Algo Repelente | William F. Nolan
+5 | Aphra | Nancy A. Collins
 
 # Publicadas
 
