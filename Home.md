@@ -6,6 +6,7 @@ Inspiración para features:
 * https://thestoryshack.com/
 * https://short-stories.co/
 * https://www.short-story.me
+* https://clubdeescritura.com/
 * https://theshortstory.co.uk
   * Ver sección "About", donde se explica qué es un cuento.
 
