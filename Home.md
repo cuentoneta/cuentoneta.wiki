@@ -12,3 +12,4 @@ Inspiración para features:
 
 ## Recursos
 * Libros de Lectura del Bicentenario (2015): http://rescatederecursos.blogspot.com/2016/02/libros-de-lectura-del-bicentenario-plan.html
+* Lista de los ganadores del Premio Hugo al mejor relato corto: https://es.wikipedia.org/wiki/Premio_Hugo_al_mejor_relato_corto
